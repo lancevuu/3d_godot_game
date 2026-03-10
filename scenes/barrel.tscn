@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://cm2goxd8lv7jf"]
+
+[ext_resource type="PackedScene" uid="uid://c1q3nckfse8pr" path="res://models/barrel/barrel.glb" id="1_q36op"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ptqd7"]
+radius = 0.3930664
+height = 0.9235611
+
+[node name="barrel" type="StaticBody3D"]
+
+[node name="barrel" parent="." instance=ExtResource("1_q36op")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.425411, 0)
+shape = SubResource("CapsuleShape3D_ptqd7")
